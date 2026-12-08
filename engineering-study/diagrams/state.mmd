@@ -1,0 +1,7 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Posted
+    Posted --> PartiallyReturned
+    PartiallyReturned --> Returned
+    Draft --> Rejected
+    Posted --> Settled

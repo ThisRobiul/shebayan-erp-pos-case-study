@@ -1,0 +1,30 @@
+erDiagram
+    SALE ||--o{ SALE_LINE : relates_to
+    SALE ||--o{ STOCK_MOVEMENT : relates_to
+    SALE ||--o{ JOURNAL_ENTRY : relates_to
+    SALE {
+        uuid id PK
+        string branch_id
+        string status
+        string request_key
+    }
+    SALE_LINE {
+        uuid id PK
+        string sale_id
+        string sku
+        int quantity
+        int unit_paisa
+    }
+    STOCK_MOVEMENT {
+        uuid id PK
+        string sale_id
+        string warehouse_id
+        string sku
+        int delta
+    }
+    JOURNAL_ENTRY {
+        uuid id PK
+        string sale_id
+        string posting_date
+        string reference
+    }

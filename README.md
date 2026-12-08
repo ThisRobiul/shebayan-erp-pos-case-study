@@ -61,3 +61,7 @@ The demo runs on its own HTTPS subdomain. Regression checks cover ten posting/re
 This showcase contains product documentation, screenshots and the gallery presentation. Shebayan technology maintains the application source in its private engineering repository.
 
 [Shebayan technology](https://shebayantechnology.com/) · [Robiul Islam on GitHub](https://github.com/ThisRobiul)
+
+## Engineering case study
+
+[Technical design, workflows, API contracts and acceptance scenarios](engineering-study/README.md) · [Public portfolio page](https://thisrobiul.github.io/shebayantechnology-software-portfolio/studies/shebayan-erp-pos-case-study/)

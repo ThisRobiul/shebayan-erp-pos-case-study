@@ -1,0 +1,5 @@
+flowchart TD
+    S0["A cashier scans the SKU"] --> S1
+    S1["The server validates branch, price, quantity and tender"] --> S2
+    S2["Commit receipt, payment, movements and journal"] --> S3
+    S3["Print receipt from committed state"]
